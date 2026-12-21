@@ -1,1 +1,2 @@
 https://reed-oregon-rrp-distinction.trycloudflare.com
+LAN=http://192.168.31.77:8765
