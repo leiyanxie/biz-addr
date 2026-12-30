@@ -1,1 +1,2 @@
+https://type-glucose-ascii-med.trycloudflare.com
 LAN=http://192.168.31.77:8765
